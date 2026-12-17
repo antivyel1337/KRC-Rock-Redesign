@@ -1,0 +1,1212 @@
+[
+  {
+    "name": "Baja Gray",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Baja+Gray+6-a4dd08d7.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Baja Grey.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "baja-gray",
+    "productId": "baja-gray",
+    "sourceSlug": "baja-grey"
+  },
+  {
+    "name": "Baja Gray Rubble",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Baja+Gray+Rubble-3926f303.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Baja Grey Rubble.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "baja-gray-rubble",
+    "productId": "baja-gray-rubble",
+    "sourceSlug": "baja-grey-rubble"
+  },
+  {
+    "name": "Baja Red",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Baja+Red+10.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Baja Red.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "baja-red",
+    "productId": "baja-red"
+  },
+  {
+    "name": "Blue Moon",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Blue+Moon+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Blue Moon.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "blue-moon",
+    "productId": "blue-moon"
+  },
+  {
+    "name": "Butte Moss",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Montana+Moss+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Butte Moss.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "butte-moss",
+    "productId": null
+  },
+  {
+    "name": "California Gold Boulder",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/California+Gold+Boulder+2-8b2e5e42.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Cal Gold Boulder.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "california-gold-boulder",
+    "productId": "california-gold-boulder",
+    "sourceSlug": "cal-gold-boulder"
+  },
+  {
+    "name": "Copper Canyon Boulder",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Copper+Canyon+Boulder.png",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Copper Canyon Boulder.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "copper-canyon-boulder",
+    "productId": null
+  },
+  {
+    "name": "Desert Gold Boulder",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Gold+Boulder.png",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Desert Gold Boulder.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-gold-boulder",
+    "productId": null
+  },
+  {
+    "name": "Desert Marble",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Marble+1-688d5946.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Desert Marble.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-marble",
+    "productId": "desert-marble"
+  },
+  {
+    "name": "Desert Select",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Select+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Desert Select.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-select",
+    "productId": "desert-select"
+  },
+  {
+    "name": "Featherock",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Feather+Rock+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Featherrock.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "featherock",
+    "productId": null
+  },
+  {
+    "name": "Glacier Turquoise Boulder",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Glacier+Turquoise+Boulder+6.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Glacier Turquoise.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "glacier-turquoise-boulder",
+    "productId": "glacier-turquoise-boulder",
+    "sourceSlug": "glacier-turquoise"
+  },
+  {
+    "name": "Honey Onyx",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Honey+Onyx+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Honey Onyx.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "honey-onyx",
+    "productId": "honey-onyx"
+  },
+  {
+    "name": "Honey Quartz Boulder",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Honey+Quartz+Boulder+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Honey Quartz.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "honey-quartz-boulder",
+    "productId": "honey-quartz-boulder",
+    "sourceSlug": "honey-quartz"
+  },
+  {
+    "name": "Honey Quartz Rubble",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Honey+Quartz+Rubble+1-8d20a83a.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Honey Quartz Rubble.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "honey-quartz-rubble",
+    "productId": null
+  },
+  {
+    "name": "Lava Pot Rock",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Lava+Pot+Rock+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Lava Pot Rock.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "lava-pot-rock",
+    "productId": "lava-pot-rock"
+  },
+  {
+    "name": "Napa Canyon",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Napa+Canyon+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Napa Canyon.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "napa-canyon",
+    "productId": "napa-canyon"
+  },
+  {
+    "name": "Native Grey",
+    "category": "Boulders",
+    "thumb": "",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-native-grey-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "native-grey",
+    "productId": null
+  },
+  {
+    "name": "Sunrise",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sunrise+4.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Sunrise.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "sunrise",
+    "productId": "sunrise"
+  },
+  {
+    "name": "Twin Oaks",
+    "category": "Boulders",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Twin+Oaks+5.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Twin Oaks.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "twin-oaks",
+    "productId": "twin-oaks"
+  },
+  {
+    "name": "Arizona River Rock",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+River+Rock1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-river-rock-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-river-rock",
+    "productId": "arizona-river-rock"
+  },
+  {
+    "name": "Beach Pebble Black",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Black+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-black-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-black",
+    "productId": "beach-pebble-black"
+  },
+  {
+    "name": "Beach Pebble Buff",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Buff+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-buff-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-buff",
+    "productId": "beach-pebble-buff"
+  },
+  {
+    "name": "Beach Pebble Buttons Black",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Buttons+Black.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-buttons-black-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-buttons-black",
+    "productId": null
+  },
+  {
+    "name": "Beach Pebble Buttons Mix",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Buttons+Mix.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-buttons-mix-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-buttons-mix",
+    "productId": null
+  },
+  {
+    "name": "Beach Pebble La Paz",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/La+Paz+4.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-la-paz-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-la-paz",
+    "productId": "beach-pebble-la-paz"
+  },
+  {
+    "name": "Beach Pebble Mix",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Mix+2-b63666e7.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-mix-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-mix",
+    "productId": "beach-pebble-mix"
+  },
+  {
+    "name": "Beach Pebble Red",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Beach+Pebble+Red+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-beach-pebble-red-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "beach-pebble-red",
+    "productId": "beach-pebble-red"
+  },
+  {
+    "name": "Birdseye Brown",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Birdseye+Brown+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-birdseye-brown-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "birdseye-brown",
+    "productId": "birdseye-brown"
+  },
+  {
+    "name": "Decco Rio",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Decco+Rio.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-decco-rio-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "decco-rio",
+    "productId": "decco-rio"
+  },
+  {
+    "name": "Del Rio",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Del+Rio+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-del-rio-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "del-rio",
+    "productId": "del-rio"
+  },
+  {
+    "name": "Del Rio 3/8",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Del+Rio+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-del-rio-3-8-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "del-rio-3-8",
+    "productId": null
+  },
+  {
+    "name": "Mexican Sunburst",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Mexican+Sunburst+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-mexican-sunburst-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "mexican-sunburst",
+    "productId": "mexican-sunburst"
+  },
+  {
+    "name": "Mini Black Pearl",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Mini+Black+Pearl.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-mini-black-pearl-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "mini-black-pearl",
+    "productId": "mini-black-pearl"
+  },
+  {
+    "name": "Mini White Criva",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/White+Criva.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-mini-white-criva-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "mini-white-criva",
+    "productId": null
+  },
+  {
+    "name": "Mission Mountain",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Mission+Mountain+4.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-mission-mountain-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "mission-mountain",
+    "productId": "mission-mountain"
+  },
+  {
+    "name": "Rainbow Pebble",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Rainbow+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-rainbow-pebble-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "rainbow-pebble",
+    "productId": "rainbow-pebble"
+  },
+  {
+    "name": "Robbins Eggs",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Robins+Egg+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-robins-eggs-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "robbins-eggs",
+    "productId": "robbins-eggs",
+    "sourceSlug": "robins-eggs"
+  },
+  {
+    "name": "Salmon Bay",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Salmon+Bay+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-salmon-bay-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "salmon-bay",
+    "productId": "salmon-bay"
+  },
+  {
+    "name": "Salt and Pepper",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Salt+and+Pepper+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-salt-pepper-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "salt-and-pepper",
+    "productId": "salt-and-pepper",
+    "sourceSlug": "salt-pepper"
+  },
+  {
+    "name": "San Diego Tan Cobble",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Tan+Cobble+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-san-diego-cobble.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "tan-cobble",
+    "productId": "tan-cobble"
+  },
+  {
+    "name": "Pacific Cobble",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Tan+Cobble+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Pacific+Cobble.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "pacific-cobble",
+    "productId": "pacific-cobble"
+  },
+  {
+    "name": "San Joaquin Tan",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/San+Joaquin+Tan+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-san-joaquin-tan-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "san-joaquin-tan",
+    "productId": "san-joaquin-tan"
+  },
+  {
+    "name": "Sierra Cobble",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sierra+Cobble.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-sierra-cobble-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "sierra-cobble",
+    "productId": "sierra-cobble"
+  },
+  {
+    "name": "Sonora Shine",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sonora+Shine+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-sonora-shine-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "sonora-shine",
+    "productId": "sonora-shine"
+  },
+  {
+    "name": "Sunburst Pebble",
+    "category": "Cobble & Pebble",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sunburst+Pebble+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-sunburst-pebble-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "sunburst-pebble",
+    "productId": "sunburst-pebble"
+  },
+  {
+    "name": "Class II Road Base Recycled",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Road+Base.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-class-ii-road-base-recycled-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "class-ii-road-base-recycled",
+    "productId": null
+  },
+  {
+    "name": "C-Mix",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/C+Mix.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/C-Mix.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "concrete-mix",
+    "productId": "concrete-mix"
+  },
+  {
+    "name": "Washed Plaster Sand",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Washed+Plaster+Sand-cd10f9ed.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Masonry Washed Plaster Sand.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "washed-plaster-sand",
+    "productId": "washed-plaster-sand",
+    "sourceSlug": "masonry-washed-plaster-sand"
+  },
+  {
+    "name": "Playground Sand",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Playground+Sand+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Playground Sand.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "playground-sand",
+    "productId": "playground-sand"
+  },
+  {
+    "name": "Concrete Sand",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Concrete+Sand-4f01a5b8.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Concrete Sand.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "concrete-sand",
+    "productId": "concrete-sand"
+  },
+  {
+    "name": "SE-30 Sand",
+    "category": "Construction Rock & Sand",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/SE-30+Sand.jpeg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/SE-30+Sand.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "se-30-sand",
+    "productId": "se-30-sand"
+  },
+  {
+    "name": "Amber Cloud",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Honey+Quartz.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-amber-cloud-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "amber-cloud",
+    "productId": null
+  },
+  {
+    "name": "Apache Brown",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Apache_Brown.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-apache-brown-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "apache-brown",
+    "productId": "apache-brown"
+  },
+  {
+    "name": "Arizona Coral",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona_Coral.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-coral-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-coral",
+    "productId": "arizona-coral"
+  },
+  {
+    "name": "Barkwood",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Barkwood-d5fab7c2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-barkwood-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "barkwood",
+    "productId": "barkwood"
+  },
+  {
+    "name": "Basalt",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Basalt.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-basalt-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "basalt",
+    "productId": "basalt"
+  },
+  {
+    "name": "Black Cinder",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Black_Cinder.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-black-cinder-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "black-cinder",
+    "productId": "black-cinder"
+  },
+  {
+    "name": "Burgundy",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Burgundy.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-burgundy-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "burgundy",
+    "productId": "burgundy"
+  },
+  {
+    "name": "California Gold",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/California_Gold_1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-california-gold-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "california-gold",
+    "productId": "california-gold"
+  },
+  {
+    "name": "Carroll Canyon",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Carroll_Canyon.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-carroll-canyon-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "carroll-canyon",
+    "productId": "carroll-canyon"
+  },
+  {
+    "name": "Chamois Beige",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Chamois_Beige.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-chamois-beige-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "chamois-beige",
+    "productId": "chamois-beige"
+  },
+  {
+    "name": "Champagne Gold",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Champagne_Gold_1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-champagne-gold-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "champagne-gold",
+    "productId": "champagne-gold"
+  },
+  {
+    "name": "Copper Canyon",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Copper_Canyon_1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-copper-canyon-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "copper-canyon",
+    "productId": "copper-canyon"
+  },
+  {
+    "name": "Coyote Gold",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Coyote_Gold.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-coyote-gold-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "coyote-gold",
+    "productId": "coyote-gold"
+  },
+  {
+    "name": "Desert Beige",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Beige.jpeg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-desert-beige-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-beige",
+    "productId": null
+  },
+  {
+    "name": "Desert Gold",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Gold-dc3bfe63.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-desert-gold-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-gold",
+    "productId": "desert-gold"
+  },
+  {
+    "name": "Fossil Brown",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Fossil_Brown.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-fossil-brown-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "fossil-brown",
+    "productId": "fossil-brown"
+  },
+  {
+    "name": "Glacier Turquoise",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Glacier_Turquoise_2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-glacier-turquoise-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "glacier-turquoise",
+    "productId": "glacier-turquoise"
+  },
+  {
+    "name": "Gray Granite",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Gray+Granite.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-gray-granite-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "gray-granite",
+    "productId": "gray-granite"
+  },
+  {
+    "name": "Honey Quartz Gravel",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Honey_Quartz_Gravel.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Honey+Quartz+Gravel.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "honey-quartz-gravel",
+    "productId": "honey-quartz-gravel"
+  },
+  {
+    "name": "Construction Rock",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Imperial_Gray_2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/construction+rock+new.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "imperial-gray",
+    "productId": "imperial-gray"
+  },
+  {
+    "name": "Palm Springs Gold",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Palm_Springs_Gold.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-palm-springs-gold-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "palm-springs-gold",
+    "productId": "palm-springs-gold"
+  },
+  {
+    "name": "Prospector",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Prospector.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-prospector-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "prospector",
+    "productId": "prospector"
+  },
+  {
+    "name": "Southwest Brown",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Southwest+Brown.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-southwest-brown-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "southwest-brown",
+    "productId": "southwest-brown"
+  },
+  {
+    "name": "White Ice",
+    "category": "Crushed Rock",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/White+Ice.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/White+Ice+gravel.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "white-ice",
+    "productId": "white-ice"
+  },
+  {
+    "name": "Baja Brown DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Baja+Brown+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-baja-brown-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "baja-brown",
+    "productId": "baja-brown",
+    "sourceSlug": "baja-brown-dg"
+  },
+  {
+    "name": "Campo Gold DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Campo+Gold+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-campo-gold-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "campo-gold",
+    "productId": "campo-gold"
+  },
+  {
+    "name": "Coyote Gold DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Coyote+Gold+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Coyote+Gold+DG.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "coyote-gold-dg",
+    "productId": "coyote-gold-dg"
+  },
+  {
+    "name": "Desert Gold DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Gold+DG-afc5d5f2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-desert-gold-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "desert-gold-dg",
+    "productId": "desert-gold-dg"
+  },
+  {
+    "name": "Palm Springs Gold DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Palm+Springs+Gold+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-palm-springs-gold-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "palm-springs-gold-dg",
+    "productId": "palm-springs-gold-dg"
+  },
+  {
+    "name": "Paradise Gold DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Paradise+Gold+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-paradise-gold-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "paradise-gold",
+    "productId": "paradise-gold",
+    "sourceSlug": "paradise-gold-dg"
+  },
+  {
+    "name": "Pewter Gray DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Pewter+Gray+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-pewter-gray-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "pewter-gray",
+    "productId": "pewter-gray",
+    "sourceSlug": "pewter-gray-dg"
+  },
+  {
+    "name": "White Ice DG",
+    "category": "Decomposed Granite",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/White+Ice+DG.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-white-ice-dg-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "white-ice-dg",
+    "productId": "white-ice-dg"
+  },
+  {
+    "name": "Arizona Buckskin",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+Buckskin+3-0c94a4c8.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-buckskin-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-buckskin",
+    "productId": "arizona-buckskin"
+  },
+  {
+    "name": "Arizona Chocolate",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+Chocolate+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-chocolate-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-chocolate",
+    "productId": "arizona-chocolate"
+  },
+  {
+    "name": "Arizona Classic Oak",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+Classic+Oak+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-classic-oak-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-classic-oak",
+    "productId": "arizona-classic-oak"
+  },
+  {
+    "name": "Arizona Rosa",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+Rosa+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-rosa-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-rosa",
+    "productId": "arizona-rosa"
+  },
+  {
+    "name": "Arizona Sedona Red",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Arizona+Sedona+Red+1.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-arizona-sedona-red-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "arizona-sedona-red",
+    "productId": "arizona-sedona-red"
+  },
+  {
+    "name": "Autumn Gold",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Autumn+Gold+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-autumn-gold-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "autumn-gold",
+    "productId": "autumn-gold"
+  },
+  {
+    "name": "Bighorn Creek",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Big+Horn+4.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-bighorn-creek-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "bighorn-creek",
+    "productId": null
+  },
+  {
+    "name": "Bluestone Blue",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Bluestone-2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Bluestone+Blue+Blue.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "bluestone",
+    "productId": "bluestone",
+    "sourceSlug": "bluestone-blue"
+  },
+  {
+    "name": "Bluestone Full Color",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Bluestone-4.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Bluestone+Full+Color.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "bluestone-full-color",
+    "productId": "bluestone-full-color",
+    "sourceSlug": "bluestone-blue-full"
+  },
+  {
+    "name": "Cameron Brown",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Cameron+5.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-cameron-brown-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "cameron-brown",
+    "productId": "cameron-brown"
+  },
+  {
+    "name": "Castle Ridge",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Castle+Ridge+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-castle-ridge-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "castle-ridge",
+    "productId": "castle-ridge"
+  },
+  {
+    "name": "Cherokee Charcoal",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Cherokee+Charcoal+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-cherokee-charcoal-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "cherokee-charcoal",
+    "productId": "cherokee-charcoal"
+  },
+  {
+    "name": "Fossil Creek",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Fossil+Creek+6.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/Fossil+Creek.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "fossil-creek",
+    "productId": "fossil-creek"
+  },
+  {
+    "name": "Cordova Platinum",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Cordova+Platinum+8.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-cordova-platinum-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "cordova-platinum",
+    "productId": "cordova-platinum"
+  },
+  {
+    "name": "Earthtone",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Earthtone+3.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-earthtone-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "earthtone",
+    "productId": "earthtone"
+  },
+  {
+    "name": "Platinum Gold",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Platinum+Gold+5.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-platinum-gold-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "platinum-gold",
+    "productId": "platinum-gold"
+  },
+  {
+    "name": "Quartz Silver",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Quartz+Silver+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-quartz-silver-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "quartz-silver",
+    "productId": "quartz-silver"
+  },
+  {
+    "name": "Red Mountain",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Red+Mountain+2.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-red-mountain-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "red-mountain",
+    "productId": "red-mountain"
+  },
+  {
+    "name": "Red Sockeye",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Red+Sockeye+11.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-red-sockeye-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "red-sockeye",
+    "productId": "red-sockeye"
+  },
+  {
+    "name": "Sunset Gold",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sunset+Gold+6.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-sunset-gold-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "sunset-gold",
+    "productId": "sunset-gold"
+  },
+  {
+    "name": "Whiskey Ridge",
+    "category": "Flagstone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Whiskey+Ridge+10.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-whiskey-ridge-flagstone-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "whiskey-ridge",
+    "productId": "whiskey-ridge"
+  },
+  {
+    "name": "Amended Top Soil",
+    "category": "Soil & Bark",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Topsoil.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-amended-topsoil-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "amended-top-soil",
+    "productId": "amended-top-soil"
+  },
+  {
+    "name": "Forest Floor Mulch",
+    "category": "Soil & Bark",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Forest+Floor+Mulch.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-forest-floor-mulch-spec-sheet-9605dcd0.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "forest-floor-mulch",
+    "productId": "forest-floor-mulch"
+  },
+  {
+    "name": "Gorilla Hair",
+    "category": "Soil & Bark",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Gorilla+Hair.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-gorilla-hair-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "gorilla-hair",
+    "productId": "gorilla-hair"
+  },
+  {
+    "name": "Medium Bark",
+    "category": "Soil & Bark",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Medium+Bark.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-medium-decorative-bark-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "medium-bark",
+    "productId": "medium-bark"
+  },
+  {
+    "name": "Shredded Bark",
+    "category": "Soil & Bark",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Shredded+Bark.jpg",
+    "pdf": "https://irp.cdn-website.com/9589f359/files/uploaded/krc-rock-shredded-bark-spec-sheet.pdf",
+    "type": "Spec Sheet (PDF)",
+    "slug": "shredded-bark",
+    "productId": "shredded-bark"
+  },
+  {
+    "name": "Alabaster Grove",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Alabaster+Grove-Brushed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Alabaster+Grove+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "alabaster-grove",
+    "productId": "alabaster-grove",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Argentino Veil",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Argentino+Veil+-Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Argentino+Veil+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "argentino-veil",
+    "productId": "argentino-veil",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Aurelia",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Aurelia+Brushed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Aurelia+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "aurelia",
+    "productId": "aurelia",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Briarcliff",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Briarcliff-Honed-4x4-1.jpg",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Briarcliff+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "briarcliff",
+    "productId": "briarcliff",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Caliza Prime",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Caliza+Prime+-Granite-Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Caliza+Prime+Granite+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "caliza-prime",
+    "productId": "caliza-prime",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Cortona",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/St.-Anselm-Brushed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/cortona+spec+sheet-72c07753.pdf",
+    "slug": "cortona",
+    "productId": "cortona",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Desert Linen",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Desert+Linen--Machine-Sandblast-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Desert+Linen+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "desert-linen",
+    "productId": "desert-linen",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Dunecrest",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Kiona-Beige-Polished-NEW-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Dunecrest+Granite+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "kiona-beige",
+    "productId": "kiona-beige",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Ferrara",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Ferrara+Honed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Ferrara+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "ferrara",
+    "productId": "ferrara",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Indiana Buff",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Indiana-Buff-Machine-Sandblast-4x4-1.jpg",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Indiana+Buff+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "indiana-buff",
+    "productId": "indiana-buff",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Indiana Full Color",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Indiana-Full-Color-Gray-Brushed.jpg",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Indiana+Full+Color+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "indiana-full-color",
+    "productId": "indiana-full-color",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Ivory Crest",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Ivory+Crest+Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Ivory+Crest+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "ivory-crest",
+    "productId": "ivory-crest",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Laurel Linen",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Dunecrest-Machine-Sandblast-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Laurel+linen+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "dunecrest",
+    "productId": "dunecrest",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Luminara",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Silverdale-Honed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Luminara+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "luminara",
+    "productId": "luminara",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Nocturne",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Nocturne+Honed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Nocturne+Granite+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "nocturne",
+    "productId": "nocturne",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Obsidian Ridge",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Obsidian+Ridge+Machine-Sand-Blasted-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Obsidian+Ridge+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "obsidian-ridge",
+    "productId": "obsidian-ridge",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Portofino Blend",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/PortofinoGranite-Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Portofino+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "portofino-blend",
+    "productId": "portofino-blend",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Sandoro",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sandoro-Honed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Sandoro+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "sandoro",
+    "productId": "sandoro",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Sierra Umber",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Sierra+Umber-Polished-4x4-1.jpg",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Sierra+Umber+Cut+Stone+Spec+Sheet-f59017a5.pdf",
+    "slug": "sierra-umber",
+    "productId": "sierra-umber",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Solterra",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Solterra-Granite-Honed-4x4-1.jpg",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Solterra+Granite+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "solterra",
+    "productId": "solterra",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Strata Ridge",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Strata+Ridge-Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Strata+Ridge+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "strata-ridge",
+    "productId": "strata-ridge",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Terranova",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Terranova+-Red-Polished-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Terranova+Granite+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "terranova",
+    "productId": "terranova",
+    "type": "Spec Sheet (PDF)"
+  },
+  {
+    "name": "Veridian Coast",
+    "category": "Architectural Cut Stone",
+    "thumb": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Verde-Ola-Brushed-4x4-1.jpg.webp",
+    "pdf": "https://irp.cdn-website.com/1e549e45/files/uploaded/Veridian+Coast+Cut+Stone+Spec+Sheet.pdf",
+    "slug": "veridian-coast",
+    "productId": "veridian-coast",
+    "type": "Spec Sheet (PDF)"
+  }
+]
