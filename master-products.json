@@ -2521,8 +2521,8 @@
       ],
       "url": "/product/gns-acrylic-floor-polish",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Acrylic+floor+polish.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Interior stone, tile, and concrete floors; maintenance top coat over sealed surfaces",
+      "shortDesc": "A high-gloss maintenance coat for sealed indoor floors. Choose it when you want a reflective finish on stone, tile or concrete.",
+      "bestFor": "Sealed interior floors • Gloss maintenance",
       "tags": "",
       "sku": "34tol1710",
       "sizes": [],
@@ -2532,7 +2532,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        300,
+        500
+      ]
     },
     {
       "id": "gns-efflorescence-remover",
@@ -2544,13 +2548,13 @@
       ],
       "url": "/product/gns-efflorescence-remover",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Effflorescence.png",
-      "shortDesc": "Professional-grade cleaner that removes efflorescence, mineral deposits, and surface stains from concrete, brick, and masonry.",
-      "bestFor": "Removing white, chalky residue (efflorescence), grout haze, and cement stains from concrete, brick, and masonry",
+      "shortDesc": "A masonry cleaner for the white, chalky deposits called efflorescence. It also targets grout haze and cement stains on concrete and brick.",
+      "bestFor": "Efflorescence • Grout haze • Cement stains",
       "tags": "",
       "sku": "34RTL1856",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2567,8 +2571,8 @@
       ],
       "url": "/product/gns-extra-strength-penetrating",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Paver+Sealer.png",
-      "shortDesc": "High-performance penetrating sealer that provides long-lasting protection against moisture intrusion and staining.",
-      "bestFor": "Sealing interlocking pavers and bricks while stabilizing joint sand",
+      "shortDesc": "A clear penetrating sealer for interlocking pavers and brick. It leaves a low-gloss finish and helps keep joint sand in place.",
+      "bestFor": "Interlocking pavers • Brick • Joint sand",
       "tags": "",
       "sku": "34RTL24529",
       "sizes": [],
@@ -2578,11 +2582,15 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        150,
+        300
+      ]
     },
     {
       "id": "gns-ez-stain-cafe",
-      "name": "GNS Ez Stain Pigment Based Concrete stain",
+      "name": "GNS EZ Stain Pigment-Based Concrete Stain",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -2590,8 +2598,8 @@
       ],
       "url": "/product/gns-ez-stain-cafe",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/ez+stain+concrete+stain.png",
-      "shortDesc": "Easy-to-apply concrete stain that enhances color and creates a durable, decorative finish. available in multiple color options.",
-      "bestFor": "Enhancing and coloring concrete surfaces including patios, driveways, walkways, and vertical surfaces",
+      "shortDesc": "A pigment-based stain that adds color to concrete patios, paths and driveways. Ask KRC for the available shades and compare samples on your concrete.",
+      "bestFor": "Concrete patios • Walkways • Driveways",
       "tags": "",
       "sku": "34RTL27399",
       "sizes": [],
@@ -2601,11 +2609,15 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-grip-n-seal-quart",
-      "name": "GNS Grip 'N Seal Quart",
+      "name": "GNS Grip 'N Seal",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -2613,13 +2625,13 @@
       ],
       "url": "/product/gns-grip-n-seal-quart",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Grip+and+Seal.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Improving slip resistance on sealed or coated surfaces like concrete, tile, and stone",
+      "shortDesc": "A granular additive for compatible sealers and coatings. Check the label for the package size and compatibility with your finish.",
+      "bestFor": "Coated concrete • Sealed tile • Sealed stone",
       "tags": "",
       "sku": "34tol1706",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2636,8 +2648,8 @@
       ],
       "url": "/product/gns-grout-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Grout+Seakler.png",
-      "shortDesc": "Protective grout sealer that helps prevent staining, moisture penetration, and discoloration in grout joints.",
-      "bestFor": "Sealing grout joints in tile, pavers, and natural stone to prevent staining and moisture penetration",
+      "shortDesc": "A clear penetrating sealer that helps protect grout joints from stains and moisture. Check the grout and surrounding material before choosing a sealer.",
+      "bestFor": "Tile joints • Paver joints • Stone grout",
       "tags": "",
       "sku": "34RTL24530",
       "sizes": [],
@@ -2647,7 +2659,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        500,
+        1500
+      ]
     },
     {
       "id": "gns-heavy-duty-cleaner",
@@ -2659,13 +2675,13 @@
       ],
       "url": "/product/gns-heavy-duty-cleaner",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Heavy+Duty+Cleaner.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Removing grease, oil, wax, and heavy buildup from concrete, tile, brick, and stone surfaces",
+      "shortDesc": "Targets grease, oil, wax and heavy buildup on concrete, tile, brick and stone. Check the label for compatibility with any existing finish.",
+      "bestFor": "Grease • Oil • Wax buildup",
       "tags": "",
       "sku": "34RTL6007",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2682,8 +2698,8 @@
       ],
       "url": "/product/gns-matte-floor-polish",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Matte+Floor+Polish.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Protecting and maintaining stone, tile, and concrete floors while improving slip resistance",
+      "shortDesc": "A clear acrylic floor finish for stone, tile and concrete. The matte surface keeps reflections low.",
+      "bestFor": "Stone floors • Tile floors • Concrete floors",
       "tags": "",
       "sku": "34TOL10348",
       "sizes": [],
@@ -2693,7 +2709,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        300,
+        500
+      ]
     },
     {
       "id": "gns-multi-purpose-sealer",
@@ -2705,8 +2725,8 @@
       ],
       "url": "/product/gns-multi-purpose-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Multi+Purpose+Sealer.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Sealing concrete, tile, masonry, brick, slate, quarry tile, and stamped concrete",
+      "shortDesc": "A clear, medium-gloss finish for concrete and masonry. It also works with listed tile surfaces including slate and quarry tile.",
+      "bestFor": "Stamped concrete • Brick • Quarry tile",
       "tags": "",
       "sku": "34tol1707",
       "sizes": [],
@@ -2716,7 +2736,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-natural-look-paver-sealer",
@@ -2728,8 +2752,8 @@
       ],
       "url": "/product/gns-natural-look-paver-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Natural+Look+Pen+Sealer.png",
-      "shortDesc": "Sealer that protects pavers while preserving their natural appearance without adding gloss.",
-      "bestFor": "Sealing interlocking pavers and bricks while stabilizing joint sand",
+      "shortDesc": "Seals interlocking pavers and brick while keeping the original color visible. It also helps stabilize the sand between pavers.",
+      "bestFor": "Interlocking pavers • Brick • Joint sand",
       "tags": "",
       "sku": "34RTL26195",
       "sizes": [],
@@ -2739,7 +2763,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-natural-look-penetrating-sealer-1-gal",
@@ -2751,8 +2779,8 @@
       ],
       "url": "/product/gns-natural-look-penetrating-sealer-1-gal",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Natural+Look+Pen+Sealer.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Sealing concrete, brick, stone, stucco, and pavers without altering surface appearance",
+      "shortDesc": "A clear penetrating sealer that preserves the surface’s natural color and leaves a non-gloss finish. Listed surfaces include stone, concrete, brick and stucco.",
+      "bestFor": "Natural stone • Concrete • Brick and stucco",
       "tags": "",
       "sku": "34tol1708",
       "sizes": [],
@@ -2762,7 +2790,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        150,
+        300
+      ]
     },
     {
       "id": "gns-neutral-cleaner",
@@ -2774,13 +2806,13 @@
       ],
       "url": "/product/gns-neutral-cleaner",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Neutral+Cleaner.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Routine cleaning of concrete, tile, natural stone, and vinyl surfaces",
+      "shortDesc": "A neutral cleaner for routine floor and surface care. Listed materials include natural stone, tile, concrete and vinyl.",
+      "bestFor": "Routine cleaning • Stone and tile • Concrete and vinyl",
       "tags": "",
       "sku": "34tol1709",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2797,13 +2829,13 @@
       ],
       "url": "/product/gns-neutralizing-rinse-2-lbs",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Rinse+and+Cleaner.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Neutralizing surfaces after acid cleaning and preparing concrete, brick, tile, and stone before sealing",
+      "shortDesc": "A concentrated rinse for surface preparation after acid cleaning. Check the product label for the preparation requirements of your material and sealer.",
+      "bestFor": "Surface preparation • Post-cleaning rinse",
       "tags": "",
       "sku": "34RTL5063",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2820,8 +2852,8 @@
       ],
       "url": "/product/gns-ole-mexican-tile-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Mexican+Tile+Sealer.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Sealing porous surfaces like Saltillo, terra cotta, Tecate pavers, and Mexican tile for enhanced color and protection",
+      "shortDesc": "A high-gloss sealer that deepens the color of porous Mexican tile. Compare the finished color on a sample of your Saltillo, terra cotta or Tecate paver.",
+      "bestFor": "Saltillo tile • Terra cotta • Tecate pavers",
       "tags": "",
       "sku": "34RTL6095",
       "sizes": [],
@@ -2831,11 +2863,15 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-paver-sealer-&-sand-stabilizer-1",
-      "name": "GNS Paver Sealer & Sand Stabilizer 1",
+      "name": "GNS Paver Sealer & Sand Stabilizer",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -2843,13 +2879,13 @@
       ],
       "url": "/product/gns-paver-sealer-&-sand-stabilizer-1",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Natural+Look+Paver+Sealer.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Paver care",
+      "shortDesc": "A paver sealer that also stabilizes joint sand. Ask KRC about the finish and coverage for your paver type and joint depth.",
+      "bestFor": "Paver care • Joint sand",
       "tags": "",
       "sku": "",
       "sizes": [],
       "packaging": [],
-      "unit": "units",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2866,8 +2902,8 @@
       ],
       "url": "/product/gns-paver-sealer-enhanced-look",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Enhanced+look+Pver+sealer.png",
-      "shortDesc": "Sealer that enhances color and provides a richer, wet-look finish while protecting surfaces from the elements.",
-      "bestFor": "Sealing interlocking pavers and bricks while enhancing color and stabilizing joint sand",
+      "shortDesc": "A water-based sealer for interlocking pavers and brick. It deepens the surface color and helps hold joint sand in place.",
+      "bestFor": "Color enhancement • Pavers • Brick",
       "tags": "",
       "sku": "34RTL26084",
       "sizes": [],
@@ -2877,7 +2913,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        150,
+        300
+      ]
     },
     {
       "id": "gns-phosphoric-acid-cleaner",
@@ -2889,13 +2929,13 @@
       ],
       "url": "/product/gns-phosphoric-acid-cleaner",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Phosphoric+Cleaner.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Removing efflorescence, grout haze, cement residue, hard water stains, lime, and rust from concrete and masonry surfaces",
+      "shortDesc": "An acid-based cleaner for mineral stains and cement residue on compatible concrete and masonry. Confirm surface compatibility on the product label.",
+      "bestFor": "Mineral deposits • Grout haze • Cement residue",
       "tags": "",
       "sku": "34RTL4305",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2912,13 +2952,13 @@
       ],
       "url": "/product/gns-poultice-paste-12-1-lb",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Poulitce+Paste.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Removing deep-set stains like oil, wine, coffee, smoke, and organic stains from stone and masonry",
+      "shortDesc": "A paste for drawing deep stains out of stone and masonry. Match the product to the surface and stain, such as oil, wine or coffee.",
+      "bestFor": "Oil spots • Wine stains • Coffee stains",
       "tags": "",
       "sku": "34RTL5076",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "containers",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
@@ -2935,8 +2975,8 @@
       ],
       "url": "/product/gns-slate-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Slate+Sealer.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Sealing slate, quarry tile, flagstone, and terrazzo surfaces",
+      "shortDesc": "A clear, low-gloss sealer for slate, flagstone, quarry tile and terrazzo. Compare the sheen on a sample before selecting a finish.",
+      "bestFor": "Slate • Flagstone • Quarry tile and terrazzo",
       "tags": "",
       "sku": "34TOL6328",
       "sizes": [],
@@ -2946,7 +2986,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-stain-defense-sealer-1-quart",
@@ -2958,18 +3002,22 @@
       ],
       "url": "/product/gns-stain-defense-sealer-1-quart",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Stain+Defense.png",
-      "shortDesc": "Advanced stain-resistant sealer that protects surfaces from spills, moisture, and everyday wear.",
-      "bestFor": "Protecting natural stone, grout, concrete, brick, and masonry without altering appearance",
+      "shortDesc": "A clear penetrating sealer for stain protection on stone, grout and masonry. It preserves a natural, non-gloss appearance.",
+      "bestFor": "Natural stone • Grout • Masonry",
       "tags": "",
       "sku": "34RTL1852",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "quarts",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        250,
+        1000
+      ]
     },
     {
       "id": "gns-stone-color-enhancer-sealer-ex-1-quart",
@@ -2981,18 +3029,22 @@
       ],
       "url": "/product/gns-stone-color-enhancer-sealer-ex-1-quart",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/stone+color+enhance.png",
-      "shortDesc": "High-quality surface treatment designed to protect, enhance, and extend the life of concrete, stone, and masonry surfaces.",
-      "bestFor": "Enhancing and sealing natural stone including flamed, honed, textured, and tumbled finishes",
+      "shortDesc": "Deepens the color of natural stone for a wet look. Compare a sealed sample with a dry piece of the same stone and finish.",
+      "bestFor": "Honed stone • Flamed stone • Tumbled stone",
       "tags": "",
       "sku": "34RTL5074",
       "sizes": [],
       "packaging": [],
-      "unit": "gallons",
+      "unit": "quarts",
       "pickup": true,
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        150,
+        300
+      ]
     },
     {
       "id": "gns-stone-sealant-impregnator",
@@ -3004,8 +3056,8 @@
       ],
       "url": "/product/gns-stone-sealant-impregnator",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Concrete+Mason+Impreg.png",
-      "shortDesc": "Deep penetrating sealer designed to protect concrete and masonry from water, stains, and weathering while maintaining a natural look.",
-      "bestFor": "Protecting decorative and plain concrete, masonry, and stone from oil and staining",
+      "shortDesc": "A penetrating sealer for concrete, masonry and stone. It helps protect the surface from oil and other stains while retaining a natural appearance.",
+      "bestFor": "Concrete • Masonry • Natural stone",
       "tags": "",
       "sku": "34tol1711",
       "sizes": [],
@@ -3015,7 +3067,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        150,
+        300
+      ]
     },
     {
       "id": "gns-wet-look-paver-sealer-lacquer",
@@ -3027,8 +3083,8 @@
       ],
       "url": "/product/gns-wet-look-paver-sealer-lacquer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Wet+Look+Lacq.png",
-      "shortDesc": "High-gloss sealer that enhances color depth and provides a wet-look finish while protecting surfaces.",
-      "bestFor": "Enhancing and sealing concrete, pavers, brick, slate, flagstone, and exposed aggregate",
+      "shortDesc": "A clear, high-gloss lacquer that brings out the color in pavers, brick and flagstone. Compare the shine on a sample in the light where the paving will be installed.",
+      "bestFor": "Pavers • Brick • Flagstone",
       "tags": "",
       "sku": "34RTL26193",
       "sizes": [],
@@ -3038,11 +3094,15 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gns-wet-look-wb-sealer",
-      "name": "GNS Wet Look Wb Sealer",
+      "name": "GNS Wet Look WB Sealer",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -3050,8 +3110,8 @@
       ],
       "url": "/product/gns-wet-look-wb-sealer",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Wet+Look+WB.png",
-      "shortDesc": "High-gloss sealer that enhances color depth and provides a wet-look finish while protecting surfaces.",
-      "bestFor": "Enhancing decorative concrete, stamped concrete, and exposed aggregate",
+      "shortDesc": "A water-based acrylic sealer for a glossy, wet look on decorative concrete. It highlights the pattern of stamped concrete and the color of exposed aggregate.",
+      "bestFor": "Decorative concrete • Stamped concrete • Exposed aggregate",
       "tags": "",
       "sku": "34RTL5001",
       "sizes": [],
@@ -3061,7 +3121,11 @@
       "delivery": true,
       "stock": "unconfirmed",
       "price": null,
-      "isNew": false
+      "isNew": false,
+      "coverageRange": [
+        200,
+        400
+      ]
     },
     {
       "id": "gorilla-hair",
@@ -3583,7 +3647,7 @@
     },
     {
       "id": "oc-block-6x8x16",
-      "name": "OC Block 6x8x16",
+      "name": "OC Block 6 × 8 × 16",
       "category": "Concrete, Cement & Masonry",
       "subcategory": "",
       "collections": [
@@ -3591,8 +3655,8 @@
       ],
       "url": "/product/oc-block-6x8x16",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/6x8x16.png",
-      "shortDesc": "Lightweight structural CMU ideal for small walls, partitions, and construction projects where reduced block weight is preferred.",
-      "bestFor": "Structural walls, garden walls, and general masonry applications where a lower profile block is preferred",
+      "shortDesc": "A 6″-wide concrete masonry unit with a nominal 8″ × 16″ face. Match the width and length to the block schedule for your project.",
+      "bestFor": "Walls • Garden walls",
       "tags": "",
       "sku": "",
       "sizes": [],
@@ -3606,7 +3670,7 @@
     },
     {
       "id": "oc-block-6x8x8-1",
-      "name": "OC Block 6X8X8",
+      "name": "OC Block 6 × 8 × 8",
       "category": "Concrete, Cement & Masonry",
       "subcategory": "",
       "collections": [
@@ -3614,8 +3678,8 @@
       ],
       "url": "/product/oc-block-6x8x8-1",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/6x8x8-928fcc59.png",
-      "shortDesc": "Compact concrete masonry unit designed for finishing courses, corners, and tight spaces where a full block won’t fit.",
-      "bestFor": "Walls, structural masonry, partitions, and general construction projects",
+      "shortDesc": "A 6″-wide concrete masonry unit with a nominal 8″ × 8″ face. Match the width and length to the block schedule for your project.",
+      "bestFor": "Walls • Partitions",
       "tags": "",
       "sku": "",
       "sizes": [],
@@ -3629,7 +3693,7 @@
     },
     {
       "id": "oc-block-8x8x16",
-      "name": "OC BLOCK 8X8X16",
+      "name": "OC Block 8 × 8 × 16",
       "category": "Concrete, Cement & Masonry",
       "subcategory": "",
       "collections": [
@@ -3637,8 +3701,8 @@
       ],
       "url": "/product/oc-block-8x8x16",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/8x8x16.png;https://irp.cdn-website.com/9589f359/dms3rep/multi/8x8x16+BB+.png",
-      "shortDesc": "The most common concrete masonry unit used for structural walls, foundations, and general block construction.",
-      "bestFor": "Structural walls, retaining walls, foundations, and general masonry construction",
+      "shortDesc": "A 8″-wide concrete masonry unit with a nominal 8″ × 16″ face. Match the width and length to the block schedule for your project.",
+      "bestFor": "Walls • General masonry",
       "tags": "",
       "sku": "",
       "sizes": [],
@@ -3652,7 +3716,7 @@
     },
     {
       "id": "oc-block-8x8x8",
-      "name": "OC Block 8X8X8",
+      "name": "OC Block 8 × 8 × 8",
       "category": "Concrete, Cement & Masonry",
       "subcategory": "",
       "collections": [
@@ -3660,8 +3724,8 @@
       ],
       "url": "/product/oc-block-8x8x8",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/8x8x8.png",
-      "shortDesc": "Compact concrete masonry unit designed for finishing courses, corners, and tight spaces where a full block won’t fit.",
-      "bestFor": "Columns, piers, small walls, and structural or decorative masonry applications",
+      "shortDesc": "A 8″-wide concrete masonry unit with a nominal 8″ × 8″ face. Match the width and length to the block schedule for your project.",
+      "bestFor": "Columns • Piers • Small walls",
       "tags": "",
       "sku": "",
       "sizes": [],
@@ -4319,7 +4383,7 @@
       ],
       "url": "/product/tan-cobble",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Tan+Cobble+2.jpg",
-      "shortDesc": "Warm, earthy tones including shades of light brown, beige, and soft gray, with naturally rounded and smoothed surfaces.",
+      "shortDesc": "San Diego Tan Cobble blends sandy brown and warm taupe tones. The 2–5″ stones give dry creek beds and borders a defined edge.",
       "bestFor": "Dry Creek Beds • Landscape Accents • Garden Borders • Decorative Ground Cover • Natural Landscape Designs",
       "tags": "",
       "sku": "",
@@ -4347,7 +4411,7 @@
       ],
       "url": "/product/pacific-cobble",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Tan+Cobble+1.jpg",
-      "shortDesc": "Warm, earthy tones including shades of light brown, beige, and soft gray, with naturally rounded and smoothed surfaces.",
+      "shortDesc": "A 2–5″ cobble in a mix of warm tan and brown tones. View a sample to see the color range before laying out a dry creek bed or garden border.",
       "bestFor": "Dry Creek Beds • Landscape Accents • Garden Borders • Decorative Ground Cover • Natural Landscape Designs",
       "tags": "",
       "sku": "",
@@ -4917,7 +4981,7 @@
     },
     {
       "id": "chapin-ch1002-hand-sprayer-48oz",
-      "name": "Chapin Hand Sprayer 48oz",
+      "name": "Chapin Hand Sprayer 48 oz",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -4925,8 +4989,8 @@
       ],
       "url": "/product/chapin-ch1002-hand-sprayer-48oz",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Multi+purp+Sprayer.png",
-      "shortDesc": "Versatile 48 oz multi-purpose sprayer designed for general use including cleaners, sealers, and light-duty applications.",
-      "bestFor": "Hand spraying",
+      "shortDesc": "A 48 oz hand sprayer for small areas and spot applications. Check your product label and the sprayer’s compatibility before selecting a model.",
+      "bestFor": "Hand spraying • Spot applications",
       "tags": "",
       "sku": "34TOL3132",
       "sizes": [],
@@ -4940,7 +5004,7 @@
     },
     {
       "id": "chapin-ch10027-hand-sprayer-acetone-48oz",
-      "name": "Chapin Hand Sprayer Acetone 48oz",
+      "name": "Chapin Acetone Hand Sprayer 48 oz",
       "category": "Sealers & Stone Care",
       "subcategory": "",
       "collections": [
@@ -4948,7 +5012,7 @@
       ],
       "url": "/product/chapin-ch10027-hand-sprayer-acetone-48oz",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Acetone+sprayer.png",
-      "shortDesc": "Versatile 48 oz multi-purpose sprayer designed for general use including cleaners, sealers, and light-duty applications.",
+      "shortDesc": "The acetone model in the Chapin 48 oz hand sprayer range. Confirm compatibility with the specific product you plan to spray.",
       "bestFor": "Hand spraying",
       "tags": "",
       "sku": "34TOL3133",
@@ -4971,7 +5035,7 @@
       ],
       "url": "/product/bluestone",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Bluestone-2.jpg",
-      "shortDesc": "Natural bluestone flagstone featuring soft blue-gray tones with subtle variation and organic texture. This durable, versatile stone creates a clean, modern look while still feeling natural, making it ideal for patios, walkways, and stepping stone applications.",
+      "shortDesc": "Bluestone Blue flagstone has a cool blue-gray palette with soft charcoal variation. Compare the thickness options for your patio or garden path.",
       "bestFor": "Patios • Walkways • Stepping Stones • Outdoor Living Areas • Garden Paths • Modern Landscapes",
       "tags": "flagstone gray bluestone",
       "sku": "",
@@ -4999,7 +5063,7 @@
       ],
       "url": "/product/bluestone-full-color",
       "img": "https://irp.cdn-website.com/9589f359/dms3rep/multi/Bluestone-5.jpg",
-      "shortDesc": "Natural bluestone flagstone featuring soft blue-gray tones with subtle variation and organic texture. This durable, versatile stone creates a clean, modern look while still feeling natural, making it ideal for patios, walkways, and stepping stone applications.",
+      "shortDesc": "Full Color bluestone brings more color variation to a patio or walkway. View several pieces together to judge the blend across the finished surface.",
       "bestFor": "Patios • Walkways",
       "tags": "flagstone gray bluestone",
       "sku": "",
